@@ -6,7 +6,9 @@ import NavLink from './NavLink';
 import { motion } from 'framer-motion';
 const links = [
   { url: '/', title: "Home" },
-  { url: '/portfolio', title: "Projects" },
+  { url: '/projects', title: "Projets" },
+  { url: '/skills', title: "Compétences" },
+  { url: '/design', title: "Design" },
 ];
 
 function Navbar() {
@@ -83,7 +85,7 @@ function Navbar() {
 
       {/* Social media links */}
       <div className="hidden md:flex gap-4 w-1/3 ml-[91px]">
-        <Link href='#'>
+        <Link href='https://github.com/imane-pro' target="_blank" rel="noopener noreferrer">
           <Image src="/github.png" width={24} height={24} alt="GitHub" />
         </Link>
         <Link href='#'>

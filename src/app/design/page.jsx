@@ -116,7 +116,10 @@ const PortfolioPage = () => {
   return (
     <div className="h-full">
       <div className="w-screen h-[calc(100vh-6rem)] flex items-center justify-center text-8xl text-center">
-        My Works
+        <div>
+          Design &amp; UI/UX
+          <p className="mt-6 text-lg text-gray-600">Ma passion créative, en dehors du code</p>
+        </div>
       </div>
       
       {/* Section des projets de design */}
